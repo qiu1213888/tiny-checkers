@@ -47,9 +47,9 @@ def ev(b,s):
  t=0;n=0
  for i,p in enumerate(b):
   if p==1:t+=100+(i//4)*4+(i<4)*4;n+=1
-  elif p==2:t+=300+K[i];n+=1
+  elif p==2:t+=150+K[i];n+=1
   elif p==3:t-=100+(7-i//4)*4+(i>27)*4;n+=1
-  elif p==4:t-=300+K[i];n+=1
+  elif p==4:t-=150+K[i];n+=1
  if n<=10:t=t*6//5
  return t*s+4
 def qs(b,s,a,be,pl):
